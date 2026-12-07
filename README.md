@@ -2,8 +2,6 @@
 
 Cybersecurity student at UNEC, based in Baku. I build Android apps with Kotlin and Jetpack Compose.
 
-**Skills:** Kotlin, Jetpack Compose, Room, Python, Git, Linux
-
 ### Projects
 
 **[Xərc izləyici](https://github.com/saleh-mammadov/xerc-izleyici)**  
