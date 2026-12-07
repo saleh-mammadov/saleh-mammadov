@@ -7,7 +7,7 @@ Information Security student based in Baku, Azerbaijan. I build privacy-focused 
 
 ### Projects
 
-**[Xərc izləyici](https://github.com/salehmammadov2020-ux/xerc-izleyici)**
+**[Xərc izləyici](https://github.com/salehmammadov2020-ux/xerc-izleyici)**  
 Offline Android expense tracker that records Google Wallet payments automatically. Monthly budget, subscriptions, debts, reminders and backups, with no internet permission.
 
 <a href="https://github.com/salehmammadov2020-ux/xerc-izleyici"><img src="https://raw.githubusercontent.com/salehmammadov2020-ux/xerc-izleyici/main/docs/screenshots/01-home.png" width="170" alt="Home" /></a>&nbsp;
