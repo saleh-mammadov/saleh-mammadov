@@ -1,23 +1,19 @@
-### Hi, I'm Saleh 👋
+## Saleh Məmmədov
 
-Information Security student from **Baku, Azerbaijan**. I build privacy-first Android apps with Kotlin and Jetpack Compose, and I'm interested in security, mobile development and automation.
+Information Security student based in Baku, Azerbaijan. I build privacy-focused Android apps with Kotlin and Jetpack Compose.
 
-#### 🛠️ Tech
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+**Focus:** information security, Android development, automation  
+**Tools:** Kotlin, Jetpack Compose, Room, Python, Git, Linux
 
-#### 📱 Featured project
+### Projects
 
-**[Xərc izləyici](https://github.com/salehmammadov2020-ux/xerc-izleyici)** — a private, offline Android expense tracker that records Google Wallet payments automatically.
-Monthly budget with a donut overview, cash entry in two taps, subscriptions, debts, reminders, biometric lock and backups — with **no internet permission**.
+**[Xərc izləyici](https://github.com/salehmammadov2020-ux/xerc-izleyici)**
+Offline Android expense tracker that records Google Wallet payments automatically. Monthly budget, subscriptions, debts, reminders and backups, with no internet permission.
 
-<a href="https://github.com/salehmammadov2020-ux/xerc-izleyici"><img src="https://raw.githubusercontent.com/salehmammadov2020-ux/xerc-izleyici/main/docs/screenshots/01-home.png" width="180" alt="Xərc izləyici home screen" /></a>
-<a href="https://github.com/salehmammadov2020-ux/xerc-izleyici"><img src="https://raw.githubusercontent.com/salehmammadov2020-ux/xerc-izleyici/main/docs/screenshots/04-cash-entry.png" width="180" alt="Cash entry" /></a>
-<a href="https://github.com/salehmammadov2020-ux/xerc-izleyici"><img src="https://raw.githubusercontent.com/salehmammadov2020-ux/xerc-izleyici/main/docs/screenshots/05-subscriptions.png" width="180" alt="Subscriptions" /></a>
+<a href="https://github.com/salehmammadov2020-ux/xerc-izleyici"><img src="https://raw.githubusercontent.com/salehmammadov2020-ux/xerc-izleyici/main/docs/screenshots/01-home.png" width="170" alt="Home" /></a>&nbsp;
+<a href="https://github.com/salehmammadov2020-ux/xerc-izleyici"><img src="https://raw.githubusercontent.com/salehmammadov2020-ux/xerc-izleyici/main/docs/screenshots/04-cash-entry.png" width="170" alt="Cash entry" /></a>&nbsp;
+<a href="https://github.com/salehmammadov2020-ux/xerc-izleyici"><img src="https://raw.githubusercontent.com/salehmammadov2020-ux/xerc-izleyici/main/docs/screenshots/05-subscriptions.png" width="170" alt="Subscriptions" /></a>
 
-#### 🌍 Languages
-Azerbaijani · Turkish · English
+### Languages
+
+Azerbaijani, Turkish, English
